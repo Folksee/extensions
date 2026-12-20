@@ -8,6 +8,19 @@ const METABRAIN_DB_PATH = join(homedir(), ".metabrain.db");
 
 export const OFFICIAL_ENTRIES: RegistryEntry[] = [
   {
+    name: "folksee",
+    title: "Folksee",
+    description:
+      "Plan a group video gift: get current facts about Folksee, ideas for what to say in a birthday, farewell, retirement or wedding video message, questions to ask the folks recording, and a link to start a reel with the occasion filled in. 4 read-only tools. Official server run by Folksee Tribute Inc. Hosted Streamable HTTP server at https://mcp.folksee.com/mcp with no account or API key, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.",
+    icon: "https://mcp.folksee.com/icon-256.png",
+    homepage: "https://www.folksee.com/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.folksee.com/mcp"],
+    },
+    remoteUrl: "https://mcp.folksee.com/mcp",
+  },
+  {
     name: "tihub",
     title: "TiHub",
     description:

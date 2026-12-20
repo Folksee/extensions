@@ -1,5 +1,9 @@
 # Model Context Protocol Registry Changelog
 
+## [Add Folksee MCP Server] - 2026-12-19
+
+- Add Folksee to the official registry: plan a group video gift with facts about Folksee, ideas for video messages, questions to ask the folks recording, and a link to start a reel. 4 read-only tools. Hosted Streamable HTTP server at https://mcp.folksee.com/mcp with no account or API key, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.
+
 ## [Add TiHub MCP Server] - 2026-12-19
 
 - Add TiHub to the official registry: Databricks, Snowflake, Redshift, Glue and AWS cost estimates on public list prices. Hosted Streamable HTTP server at https://mcp.tihub.space/mcp with no authentication, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.
